@@ -1,0 +1,22 @@
+name: android-use
+version: 0.1.0
+description: >-
+  Android device control for Hermes via the accessibility UI tree.
+  Observes the screen through the Android accessibility hierarchy
+  (uiautomator dump over ADB) and acts with tap / long-press / type /
+  scroll / gesture / nav keys / app launch. Every action returns the
+  fresh accessibility tree so the agent runs an observe-act loop.
+provides_tools:
+  - click
+  - long_press
+  - set_text
+  - scroll
+  - gesture
+  - back
+  - home
+  - recents
+  - open_app
+  - wait
+  - done
+provides_hooks:
+  - pre_llm_call
